@@ -1,5 +1,7 @@
 # Megamundo TV
 
+> **Yo dawg, I heard you like GTA VI on PC, so we put GTA VI on PC inside your GTA VI on PC, so you can watch how we got GTA VI running on PC while playing GTA VI on PC.**
+
 Sit down at Jason's TV and tune to **Megamundo** with the usual channel controls. The station plays [Undocumented Behavior's GTA VI on PC series](https://www.youtube.com/playlist?list=PLbS_hEVlntvw), starting with the newest available episode and looping through the local playlist. No extra menu, browser window or hotkey.
 
 **[Download the Windows prerelease](https://github.com/hoverbike1/MegamundoTV/releases/tag/v0.1.3)** · [Credits and third-party notices](CREDITS.md)
